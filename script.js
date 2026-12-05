@@ -6,6 +6,7 @@ const projects = [
         description: "A flower drawn and animated with only HTML and CSS: glowing pink petals, a stem, leaves, and a bloom animation on a dark background.",
         tech: ["HTML", "CSS"],
         status: "Completed"
+        repoUrl: "https://github.com/tlennear3/flower"
     },
     {
         id: "vision-board",
@@ -13,6 +14,7 @@ const projects = [
         description: "A vision board page that lays out personal goals and inspiration in a clean, visual layout.",
         tech: ["HTML", "CSS"],
         status: "Completed"
+         repoUrl: "https://github.com/tlennear3/Vision-Board"
     },
     {
         id: "fitness",
@@ -20,6 +22,7 @@ const projects = [
         description: "A website for personal training that presents services and fitness information, with interactive features added through JavaScript.",
         tech: ["HTML", "CSS", "JavaScript"],
         status: "In progress"
+         repoUrl: "https://github.com/tlennear3/Personal-Fitness-Page-1"
     }
 ];
 
