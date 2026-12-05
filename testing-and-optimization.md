@@ -41,7 +41,7 @@ Improvement made: I shrunk the family.jpg image to make the performance better.
 
 - All images use `max-width: 100%; height: auto`.
 - `width` and `height` attributes are set so the page does not shift while loading.
-- `profile1.jpg` is below the fold and uses `loading="lazy"`. The hero photo is not lazy-loaded because it is visible on first load.
+- `family.jpg` is below the fold and uses `loading="lazy"`. The hero photo is not lazy-loaded because it is visible on first load.
 
 ## 8C. Unused code and resources
 
