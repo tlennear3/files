@@ -19,15 +19,16 @@ Screenshots are in `docs/screenshots/`. Each width was loaded in a browser and c
 
 ## 7G. Usability test
 
-Tester: FILL IN (name or description, for example "classmate, first time seeing the site")
-Date: FILL IN
+Tester: Yoselin,Friend, first time seeing the site
+Date: 12/05/2026
 Task given: FILL IN (for example "Find my GitHub link and send me a message")
 
 Observations:
-1. FILL IN
-2. FILL IN
+1. The tester was able to find the menu easily.
+2. The tester was able to use the contact fields efficiently.
+3. The tester was able to use the navbar and states each link takes them to the appropriate section.
 
-Improvement made: FILL IN
+Improvement made: None
 
 ## 8A. Image optimization
 
@@ -40,7 +41,7 @@ Improvement made: FILL IN
 
 - All images use `max-width: 100%; height: auto`.
 - `width` and `height` attributes are set so the page does not shift while loading.
-- `about-view.jpg` is below the fold and uses `loading="lazy"`. The hero photo is not lazy-loaded because it is visible on first load.
+- `profile1.jpg` is below the fold and uses `loading="lazy"`. The hero photo is not lazy-loaded because it is visible on first load.
 
 ## 8C. Unused code and resources
 
@@ -59,12 +60,12 @@ Run on the published URL after deployment (Chrome DevTools, Lighthouse tab, mobi
 
 | Category | Score |
 |---|---|
-| Performance | FILL IN |
-| Accessibility | FILL IN |
-| Best Practices | FILL IN |
-| SEO | FILL IN |
+| Performance | 72 |
+| Accessibility | 100 |
+| Best Practices | 96 |
+| SEO | 100 |
 
-Date run: FILL IN
+Date run: 12/05/2026
 
 ## 8F. Performance issue and optimization
 
@@ -75,5 +76,5 @@ Optimization: cropped it to the subject, resized it to 400 x 520 pixels (twice t
 
 | Browser and version | Device | Menu | Form validation | Theme toggle | Images | Result |
 |---|---|---|---|---|---|---|
-| Chrome FILL IN | FILL IN | FILL IN | FILL IN | FILL IN | FILL IN | FILL IN |
-| Firefox or Safari FILL IN | FILL IN | FILL IN | FILL IN | FILL IN | FILL IN | FILL IN |
+| Chrome Macbook | Works | Works | Works | Works | Load | Pass |
+| Safari 18 | MacBook | Works | Works | Works | Load | Pass |
