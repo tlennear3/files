@@ -21,21 +21,21 @@ Screenshots are in `docs/screenshots/`. Each width was loaded in a browser and c
 
 Tester: Yoselin,Friend, first time seeing the site
 Date: 12/05/2026
-Task given: FILL IN (for example "Find my GitHub link and send me a message")
+Task given: Observe the portfolio website, state if all nav links work and try to send a message.
 
 Observations:
 1. The tester was able to find the menu easily.
 2. The tester was able to use the contact fields efficiently.
 3. The tester was able to use the navbar and states each link takes them to the appropriate section.
 
-Improvement made: None
+Improvement made: I shrunk the family.jpg image to make the performance better.
 
 ## 8A. Image optimization
 
 | File | Before | After |
 |---|---|---|
 | profile1.jpg | 1932 x 2576 px, 894,672 bytes (874 KB) | 400 x 520 px, 41,492 bytes (41 KB), cropped and compressed at quality 80 |
-| family.jpg | cropped from the same original | 960 x 537 px, 93,171 bytes (91 KB), compressed at quality 75 |
+| family.jpg | cropped and compressed at quality 80| 900 x 8577 px, 86, 672 bytes (85 KB), cropped to the group and compressed at quality 75 |
 
 ## 8B. Fluid and lazy-loaded images
 
@@ -60,7 +60,7 @@ Run on the published URL after deployment (Chrome DevTools, Lighthouse tab, mobi
 
 | Category | Score |
 |---|---|
-| Performance | 72 |
+| Performance | 75 |
 | Accessibility | 100 |
 | Best Practices | 96 |
 | SEO | 100 |
