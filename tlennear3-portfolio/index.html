@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Timothy Lennear III, an Information Technology DevOps student at Florida International University building accessible, responsive websites.">
+    <meta name="theme-color" content="#003366">
+    <title>Timothy Lennear III | Web Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <nav aria-label="Main navigation">
+            <div class="nav-bar">
+                <button id="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+                <button id="theme-btn" type="button" aria-pressed="false">Dark mode</button>
+            </div>
+            <ul id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+        <section id="home" class="section hero" aria-labelledby="hero-title">
+            <img src="images/profile1.jpg" width="400" height="520"
+                 alt="Timothy Lennear III standing with his arms crossed on a stone fortress wall, wearing sunglasses and a black polo, with the ocean behind him"
+                 class="profile-img">
+            <div class="hero-text">
+                <h1 id="hero-title">Timothy Lennear III</h1>
+                <p class="tagline">Information Technology DevOps student building accessible websites.</p>
+                <p>Hi, I'm Tre. I'm studying at Florida International University and looking for a software engineering, web development, or product management internship.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#projects">View my projects</a>
+                    <a class="btn btn-secondary" href="#contact">Contact me</a>
+                    <a class="btn btn-secondary" href="https://github.com/tlennear3" target="_blank" rel="noopener">GitHub profile (opens in a new tab)</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section" aria-labelledby="about-title">
+            <h2 id="about-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-copy">
+                    <p>I am studying Information Technology DevOps at Florida International University. I got into web development because I enjoy seeing my work as a creative project, and the process keeps teaching me new skills.</p>
+                    <h3>Education</h3>
+                    <ul>
+                        <li>Associate degree, Eastern Florida State College</li>
+                        <li>Bachelor of Science in Information Technology DevOps, Florida International University, expected May 2028</li>
+                    </ul>
+                    <h3>Relevant coursework</h3>
+                    <p>Web Page Design, Java Programming, Discrete Math, Python Programming, Microcomputer Applications, and Professional and Technical Writing in Computing.</p>
+                    <h3>Interests</h3>
+                    <p>Exercise, cars, sports, and quality time with family and friends.</p>
+                </div>
+                <figure class="about-figure">
+                    <img src="images/about-view.jpg" width="960" height="537" loading="lazy"
+                         alt="Wide view of Timothy leaning on a weathered stone wall, with green lawns, old fortifications, and the sea in the background">
+                    <figcaption>Taking a break from the screen.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="skills" class="section" aria-labelledby="skills-title">
+            <h2 id="skills-title">Skills</h2>
+            <div class="table-wrap" role="region" aria-labelledby="skills-caption" tabindex="0">
+                <table class="skills-table">
+                    <caption id="skills-caption">Technical and professional skills</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Category</th>
+                            <th scope="col">Skill</th>
+                            <th scope="col">Level</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Web</td><td>HTML5</td><td>Intermediate</td></tr>
+                        <tr><td>Web</td><td>CSS3</td><td>Intermediate</td></tr>
+                        <tr><td>Web</td><td>JavaScript</td><td>Intermediate</td></tr>
+                        <tr><td>Tools</td><td>Git and GitHub</td><td>Intermediate</td></tr>
+                        <tr><td>Leadership</td><td>Management</td><td>Expert</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="projects" class="section" aria-labelledby="projects-title">
+            <h2 id="projects-title">Projects</h2>
+            <div class="project-tools">
+                <label for="project-filter">Show projects that use</label>
+                <select id="project-filter">
+                    <option value="all">All technologies</option>
+                    <option value="HTML">HTML</option>
+                    <option value="CSS">CSS</option>
+                    <option value="JavaScript">JavaScript</option>
+                </select>
+                <p id="project-count" role="status" aria-live="polite"></p>
+            </div>
+            <div id="project-list" class="project-grid">
+                <p class="noscript-note">Projects load with JavaScript. The three projects are Animated Flower, Vision Board, and Fitness Website.</p>
+            </div>
+
+            <h3>Saved favorites</h3>
+            <p id="favorites-summary">No favorites saved yet. Use the Save button on a project.</p>
+
+            <details class="json-box">
+                <summary>View project data as JSON</summary>
+                <p>This is the project array converted with <code>JSON.stringify()</code>, then read back with <code>JSON.parse()</code>.</p>
+                <pre id="json-output" tabindex="0"></pre>
+                <p id="json-check" role="status"></p>
+            </details>
+        </section>
+
+        <section id="contact" class="section" aria-labelledby="contact-title">
+            <h2 id="contact-title">Contact</h2>
+            <p>Fields marked required must be filled in. Your message is checked in your browser and is not sent to a server.</p>
+            <div id="error-summary" class="error-summary" role="alert" tabindex="-1" hidden></div>
+
+            <form id="contact-form" action="#" method="post" novalidate>
+                <div class="form-group">
+                    <label for="name">Full name (required)</label>
+                    <input type="text" id="name" name="name" required minlength="2" maxlength="50"
+                           pattern="[A-Za-z][A-Za-z\s'.\-]{1,49}" autocomplete="name"
+                           aria-describedby="name-error">
+                    <p class="field-error" id="name-error"></p>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email address (required)</label>
+                    <input type="email" id="email" name="email" required maxlength="100"
+                           autocomplete="email" aria-describedby="email-hint email-error">
+                    <small id="email-hint">Example: name@example.com</small>
+                    <p class="field-error" id="email-error"></p>
+                </div>
+
+                <div class="form-group">
+                    <label for="reason">Reason for contacting me (required)</label>
+                    <select id="reason" name="reason" required aria-describedby="reason-error">
+                        <option value="">Choose one</option>
+                        <option value="internship">Internship opportunity</option>
+                        <option value="project">Project collaboration</option>
+                        <option value="question">General question</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <p class="field-error" id="reason-error"></p>
+                </div>
+
+                <fieldset class="form-group">
+                    <legend>Preferred way to reply (required)</legend>
+                    <div class="choice">
+                        <input type="radio" id="reply-email" name="reply" value="email" required checked>
+                        <label for="reply-email">Email</label>
+                    </div>
+                    <div class="choice">
+                        <input type="radio" id="reply-phone" name="reply" value="phone">
+                        <label for="reply-phone">Phone call</label>
+                    </div>
+                </fieldset>
+
+                <div class="form-group">
+                    <label for="date">Best date to reach you (optional)</label>
+                    <input type="date" id="date" name="date" aria-describedby="date-error">
+                    <p class="field-error" id="date-error"></p>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone number (optional)</label>
+                    <input type="tel" id="phone" name="phone" inputmode="tel" autocomplete="tel"
+                           pattern="[0-9\-\(\)\s\+]{10,15}" aria-describedby="phone-hint phone-error">
+                    <small id="phone-hint">10 to 15 digits. Dashes, spaces, and parentheses are allowed.</small>
+                    <p class="field-error" id="phone-error"></p>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message (required)</label>
+                    <textarea id="message" name="message" rows="5" required minlength="10" maxlength="500"
+                              aria-describedby="message-hint message-error"></textarea>
+                    <small id="message-hint"><span id="message-count">0</span> of 500 characters. Minimum 10.</small>
+                    <p class="field-error" id="message-error"></p>
+                </div>
+
+                <div class="form-group">
+                    <div class="choice">
+                        <input type="checkbox" id="consent" name="consent" required aria-describedby="consent-error">
+                        <label for="consent">I agree to be contacted about this message (required)</label>
+                    </div>
+                    <p class="field-error" id="consent-error"></p>
+                </div>
+
+                <button type="submit" class="btn btn-primary submit-btn">Send message</button>
+                <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="year">2026</span> Timothy Lennear III</p>
+        <p><a href="https://github.com/tlennear3" target="_blank" rel="noopener">github.com/tlennear3 (opens in a new tab)</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

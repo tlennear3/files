@@ -35,7 +35,7 @@ Improvement made: None
 | File | Before | After |
 |---|---|---|
 | profile1.jpg | 1932 x 2576 px, 894,672 bytes (874 KB) | 400 x 520 px, 41,492 bytes (41 KB), cropped and compressed at quality 80 |
-| about-view.jpg | cropped from the same original | 960 x 537 px, 93,171 bytes (91 KB), compressed at quality 75 |
+| family.jpg | cropped from the same original | 960 x 537 px, 93,171 bytes (91 KB), compressed at quality 75 |
 
 ## 8B. Fluid and lazy-loaded images
 
@@ -76,5 +76,5 @@ Optimization: cropped it to the subject, resized it to 400 x 520 pixels (twice t
 
 | Browser and version | Device | Menu | Form validation | Theme toggle | Images | Result |
 |---|---|---|---|---|---|---|
-| Chrome Macbook | Works | Works | Works | Works | Load | Pass |
+| Chrome 158 | Macbook | Works | Works | Works | Works | Load | Pass |
 | Safari 18 | MacBook | Works | Works | Works | Load | Pass |
