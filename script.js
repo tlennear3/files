@@ -5,7 +5,7 @@ const projects = [
         title: "Animated Flower",
         description: "A flower drawn and animated with only HTML and CSS: glowing pink petals, a stem, leaves, and a bloom animation on a dark background.",
         tech: ["HTML", "CSS"],
-        status: "Completed"
+        status: "Completed",
         repoUrl: "https://github.com/tlennear3/flower"
     },
     {
@@ -13,7 +13,7 @@ const projects = [
         title: "Vision Board",
         description: "A vision board page that lays out personal goals and inspiration in a clean, visual layout.",
         tech: ["HTML", "CSS"],
-        status: "Completed"
+        status: "Completed",
          repoUrl: "https://github.com/tlennear3/Vision-Board"
     },
     {
@@ -21,7 +21,7 @@ const projects = [
         title: "Fitness Website",
         description: "A website for personal training that presents services and fitness information, with interactive features added through JavaScript.",
         tech: ["HTML", "CSS", "JavaScript"],
-        status: "In progress"
+        status: "In progress",
          repoUrl: "https://github.com/tlennear3/Personal-Fitness-Page-1"
     }
 ];
@@ -187,7 +187,7 @@ function renderProjects(list) {
 
         const link = document.createElement("a");
         link.className = "btn btn-primary";
-        link.href = project.repoUrl || GITHUB_URL;
+        link.href = project.repoUrl ||GITHUB_URL;
         link.target = "_blank";
         link.rel = "noopener";
         link.textContent = "See " + project.title + " on GitHub (new tab)";
