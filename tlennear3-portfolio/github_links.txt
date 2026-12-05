@@ -1,2 +1,2 @@
-GitHub repository: https://github.com/tlennear3/tlennear3.github.io
-Live website: https://tlennear3.github.io/
+GitHub repository: https://github.com/tlennear3/files
+Live website: https://tlennear3.github.io/files/

@@ -2,8 +2,8 @@
 
 A responsive, accessible personal portfolio built for COP3835 (Web Page Design).
 
-- **Live website:** https://tlennear3.github.io/
-- **GitHub repository:** https://github.com/tlennear3/tlennear3.github.io
+- **Live website:** https://tlennear3.github.io/files/
+- **GitHub repository:** https://github.com/tlennear3?tab=repositories
 - **GitHub profile:** https://github.com/tlennear3
 
 ## About the project
