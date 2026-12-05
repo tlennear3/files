@@ -1,0 +1,79 @@
+# Testing and Optimization Documentation
+
+Tested URL: https://tlennear3.github.io/
+
+## 3E. Responsive width testing
+
+Screenshots are in `docs/screenshots/`. Each width was loaded in a browser and checked for horizontal scrolling (page scroll width compared to viewport width) and for console errors.
+
+| Width | Device size | Horizontal scroll | Console errors | Notes |
+|---|---|---|---|---|
+| 375px | Phone | None (scroll width 375px) | None | Menu collapses behind a button; cards and form fields stack; skills table scrolls inside its own box |
+| 768px | Tablet | None (scroll width 768px) | None | Desktop navigation bar appears; project cards in two columns |
+| 1280px | Desktop | None (scroll width 1280px) | None | Hero image on the left; three-column project cards |
+
+## 7F. Wireframes
+
+- Low-fidelity: `wireframe-low-fidelity.png`
+- High-fidelity: `wireframe-high-fidelity.png` (desktop home, phone home, and phone with the menu open)
+
+## 7G. Usability test
+
+Tester: FILL IN (name or description, for example "classmate, first time seeing the site")
+Date: FILL IN
+Task given: FILL IN (for example "Find my GitHub link and send me a message")
+
+Observations:
+1. FILL IN
+2. FILL IN
+
+Improvement made: FILL IN
+
+## 8A. Image optimization
+
+| File | Before | After |
+|---|---|---|
+| profile1.jpg | 1932 x 2576 px, 894,672 bytes (874 KB) | 400 x 520 px, 41,492 bytes (41 KB), cropped and compressed at quality 80 |
+| about-view.jpg | cropped from the same original | 960 x 537 px, 93,171 bytes (91 KB), compressed at quality 75 |
+
+## 8B. Fluid and lazy-loaded images
+
+- All images use `max-width: 100%; height: auto`.
+- `width` and `height` attributes are set so the page does not shift while loading.
+- `about-view.jpg` is below the fold and uses `loading="lazy"`. The hero photo is not lazy-loaded because it is visible on first load.
+
+## 8C. Unused code and resources
+
+- One stylesheet, one script, and no external libraries, fonts, or frameworks.
+- No unused CSS rules or JavaScript functions were left in the final files.
+
+## 8D. SEO basics
+
+- Descriptive page title and a meta description in `index.html`
+- One `h1`, with `h2` for each section and `h3` for subsections
+- Descriptive alt text on both images
+
+## 8E. Lighthouse audit
+
+Run on the published URL after deployment (Chrome DevTools, Lighthouse tab, mobile).
+
+| Category | Score |
+|---|---|
+| Performance | FILL IN |
+| Accessibility | FILL IN |
+| Best Practices | FILL IN |
+| SEO | FILL IN |
+
+Date run: FILL IN
+
+## 8F. Performance issue and optimization
+
+Issue: the original profile photo was 874 KB at 1932 x 2576 pixels but is displayed about 200 pixels wide.
+Optimization: cropped it to the subject, resized it to 400 x 520 pixels (twice the display size for sharp screens), and compressed it to 41 KB, a reduction of about 95 percent. The second image is lazy-loaded.
+
+## 8G. Browser testing
+
+| Browser and version | Device | Menu | Form validation | Theme toggle | Images | Result |
+|---|---|---|---|---|---|---|
+| Chrome FILL IN | FILL IN | FILL IN | FILL IN | FILL IN | FILL IN | FILL IN |
+| Firefox or Safari FILL IN | FILL IN | FILL IN | FILL IN | FILL IN | FILL IN | FILL IN |
