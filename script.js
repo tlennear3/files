@@ -187,7 +187,7 @@ function renderProjects(list) {
 
         const link = document.createElement("a");
         link.className = "btn btn-primary";
-        link.href = GITHUB_URL;
+        link.href = project.repoUrl || GITHUB_URL;
         link.target = "_blank";
         link.rel = "noopener";
         link.textContent = "See " + project.title + " on GitHub (new tab)";
