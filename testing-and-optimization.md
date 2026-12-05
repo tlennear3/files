@@ -35,7 +35,7 @@ Improvement made: I shrunk the family.jpg image to make the performance better.
 | File | Before | After |
 |---|---|---|
 | profile1.jpg | 1932 x 2576 px, 894,672 bytes (874 KB) | 400 x 520 px, 41,492 bytes (41 KB), cropped and compressed at quality 80 |
-| family.jpg | cropped and compressed at quality 80| 900 x 8577 px, 86, 672 bytes (85 KB), cropped to the group and compressed at quality 75 |
+| family.jpg | Original full-resolution photo | 900 x 857 px, 86,672 bytes (85 KB), cropped to the group and compressed at quality 75 |
 
 ## 8B. Fluid and lazy-loaded images
 
